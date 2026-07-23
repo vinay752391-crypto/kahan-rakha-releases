@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kahan Rakha</string>
+    <string name="title_activity_main">Kahan Rakha?</string>
+    <string name="package_name">com.kahanrakha.app</string>
+    <string name="custom_url_scheme">com.kahanrakha.app</string>
+</resources>

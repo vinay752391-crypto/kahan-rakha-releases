@@ -1,0 +1,1772 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f6f7fb;color:#171722;transition:.25s}
+button,input{font:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.app{min-height:100vh;padding-bottom:100px}
+
+/* HEADER */
+.header{display:flex;align-items:center;gap:13px;padding:24px 18px 16px}
+.brandIcon{width:50px;height:50px;border-radius:17px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#6d28d9,#9333ea);color:#fff;font-size:25px;box-shadow:0 9px 24px #7c3aed35}
+.brandText{flex:1}
+.brandText h1{margin:0;font-size:22px;font-weight:800;letter-spacing:-.4px}
+.brandText p{margin:4px 0 0;color:#8b8b96;font-size:13px}
+.bellButton{width:46px;height:46px;border:1px solid #eeeef4;border-radius:15px;background:#fff;box-shadow:0 6px 18px #20203a0b;font-size:19px}
+
+/* SEARCH */
+.searchBox{height:54px;margin:4px 18px 18px;padding:0 16px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #ececf3;border-radius:17px;box-shadow:0 7px 22px #20203a08;transition:.2s}
+.searchBox:focus-within{border-color:#8b5cf6;box-shadow:0 0 0 4px #8b5cf61a}
+.searchBox span{font-size:18px}
+.searchBox input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:inherit;font-size:14px}
+.searchBox input::placeholder{color:#a2a2ac}
+.searchBox button{border:0;background:transparent;color:#888;font-size:16px}
+
+/* WELCOME */
+.welcomeCard{margin:0 18px 18px;padding:24px;min-height:158px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-radius:25px;background:linear-gradient(135deg,#5b21b6,#9333ea 65%,#a855f7);color:#fff;box-shadow:0 15px 35px #6d28d936;overflow:hidden}
+.welcomeCard h2{margin:0 0 9px;font-size:20px;line-height:1.3;letter-spacing:-.3px}
+.welcomeCard p{margin:0;max-width:250px;font-size:13px;line-height:1.55;opacity:.9}
+.welcomeEmoji{font-size:58px;filter:drop-shadow(0 8px 10px #0002)}
+
+/* QUICK ACTIONS */
+.quickActions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 18px 20px}
+.actionCard{min-height:112px;padding:16px;text-align:left;border:1px solid #eeeef5;border-radius:20px;background:#fff;box-shadow:0 8px 22px #20203a09;transition:.2s}
+.actionCard:active{transform:scale(.97)}
+.actionIcon{width:43px;height:43px;display:flex;align-items:center;justify-content:center;border-radius:14px;margin-bottom:10px;font-size:20px}
+.actionIcon.purple{background:#f0e8ff;color:#6d28d9}
+.actionIcon.blue{background:#e8f4ff;color:#1683d8}
+.actionCard strong{display:block;font-size:15px}
+.actionCard small{display:block;margin-top:4px;color:#8d8d98;font-size:12px}
+
+/* FORM */
+.addForm{margin:0 18px 26px;padding:21px;background:#fff;border:1px solid #eeeef4;border-radius:23px;box-shadow:0 9px 25px #20203a09}
+.addForm h2{margin:0 0 16px;font-size:19px}
+.addForm input{width:100%;height:52px;margin-bottom:12px;padding:0 15px;border:1px solid #e5e5ed;border-radius:14px;outline:0;background:#fafafd;color:inherit}
+.addForm input:focus{border-color:#8b5cf6;box-shadow:0 0 0 4px #8b5cf61a}
+.saveButton{width:100%;height:52px;border:0;border-radius:15px;background:linear-gradient(135deg,#7c3aed,#9333ea);color:#fff;font-weight:700;box-shadow:0 9px 20px #7c3aed2e}
+.cancelButton{width:100%;margin-top:9px;height:45px;border:0;border-radius:13px;background:#f0f0f5;color:#555}
+
+/* SECTION */
+.sectionHeader{display:flex;align-items:center;justify-content:space-between;margin:0 18px 13px}
+.sectionHeader h2{margin:0;font-size:19px;letter-spacing:-.3px}
+.sectionHeader button{border:0;background:transparent;color:#7c3aed;font-weight:700;font-size:13px}
+
+/* ITEMS */
+.itemsList{margin:0 18px}
+.itemCard{display:flex;align-items:center;gap:13px;margin-bottom:12px;padding:13px;background:#fff;border:1px solid #eeeef4;border-radius:19px;box-shadow:0 7px 20px #20203a08}
+.itemPhoto,.itemIcon{width:58px;height:58px;flex-shrink:0;border-radius:15px}
+.itemPhoto{object-fit:cover}
+.itemIcon{display:flex;align-items:center;justify-content:center;background:#f0eaff;font-size:27px}
+.itemDetails{flex:1;min-width:0}
+.itemDetails h3{margin:0 0 5px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.itemDetails p{margin:0;color:#81818c;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.itemButtons{display:flex;gap:6px}
+.itemButtons button{width:37px;height:37px;border:0;border-radius:11px;background:#f7f7fa;font-size:15px}
+
+/* EMPTY */
+.emptyState{padding:48px 20px;text-align:center;background:#fff;border:1px solid #eeeef4;border-radius:22px;box-shadow:0 7px 20px #20203a07}
+.emptyState>div{font-size:48px;margin-bottom:10px}
+.emptyState h3{margin:0 0 7px;font-size:17px}
+.emptyState p{margin:0;color:#92929d;font-size:13px}
+
+/* PAGE HEADER */
+.pageHeader{display:flex;align-items:center;gap:13px;padding:24px 18px 17px}
+.pageHeader h1{margin:0;font-size:24px;letter-spacing:-.5px}
+.pageHeader p{margin:4px 0 0;color:#8b8b96;font-size:13px}
+.backButton{width:45px;height:45px;border:1px solid #eeeef4;border-radius:15px;background:#fff;box-shadow:0 6px 18px #20203a0a;font-size:20px}
+
+/* SETTINGS */
+.settingsPage{padding-bottom:25px}
+.settingsTitle{display:flex;align-items:center;justify-content:space-between;padding:26px 18px 21px}
+.settingsTitle h1{margin:0;font-size:27px;letter-spacing:-.7px}
+.settingsTitle p{margin:5px 0 0;color:#8b8b96;font-size:13px}
+.settingsIcon{width:51px;height:51px;display:flex;align-items:center;justify-content:center;border-radius:17px;background:#eee7ff;color:#6d28d9;font-size:23px}
+
+/* SYNC CARD */
+.syncCard{margin:0 18px 18px;padding:19px;background:#fff;border:1px solid #eeeef4;border-radius:23px;box-shadow:0 9px 25px #20203a09}
+.syncTop{display:flex;align-items:flex-start;gap:13px}
+.syncIcon{width:46px;height:46px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:14px;background:#eee7ff;font-size:21px}
+.syncText{flex:1;min-width:0}
+.syncText h2{margin:1px 0 6px;font-size:17px}
+.syncStatus{display:flex;align-items:center;gap:7px;color:#168447;font-size:12px;font-weight:700}
+.syncStatus b{width:18px;height:18px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#dcfce7}
+.syncText p{margin:7px 0 0;color:#8b8b96;font-size:12px;line-height:1.45}
+.syncActive{padding:7px 10px;border-radius:10px;background:#ecfdf3;color:#15803d;font-size:10px;font-weight:800;white-space:nowrap}
+.syncDivider{height:1px;margin:18px 0;background:#f0f0f4}
+.syncRow{display:flex;align-items:center;gap:12px;min-height:62px;padding:8px 0}
+.syncRowIcon{width:40px;height:40px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:12px;background:#f5f1ff;font-size:18px}
+.syncRowInfo{flex:1;min-width:0}
+.syncRowInfo strong{display:block;font-size:13px}
+.syncRowInfo span{display:block;margin-top:4px;color:#8b8b96;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rowArrow{color:#aaa;font-size:23px}
+.syncNowButton{height:38px;padding:0 13px;border:0;border-radius:11px;background:#f0eaff;color:#6d28d9;font-size:11px;font-weight:800;white-space:nowrap}
+
+/* SETTINGS OPTIONS */
+.settingsCard,.accountCard,.aboutCard,.aboutHero,.themeCard{margin:0 18px 18px;background:#fff;border:1px solid #eeeef4;border-radius:23px;box-shadow:0 8px 23px #20203a08}
+.settingRow{width:100%;display:flex;align-items:center;gap:13px;padding:16px;border:0;border-bottom:1px solid #f0f0f4;background:transparent;text-align:left}
+.settingRow:last-child{border-bottom:0}
+.settingEmoji{width:42px;height:42px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:13px;background:#f5f1ff;font-size:19px}
+.settingRow div{flex:1;min-width:0}
+.settingRow strong{display:block;font-size:14px}
+.settingRow small{display:block;margin-top:4px;color:#8b8b96;font-size:11px}
+.settingRow b{color:#aaa;font-size:23px;font-weight:400}
+
+/* ACCOUNT */
+.accountCard{display:flex;align-items:center;gap:13px;padding:17px}
+.accountIcon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:15px;background:#eee7ff;font-size:20px}
+.accountInfo{display:flex;flex-direction:column;gap:4px;min-width:0}
+.accountInfo small{color:#999;font-size:11px}
+.accountInfo strong{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.accountInfo span{color:#888;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* LOGOUT */
+.logoutButton{width:calc(100% - 36px);margin:0 18px 18px;padding:0 16px;height:62px;display:flex;align-items:center;gap:13px;border:1px solid #fee2e2;border-radius:18px;background:#fff7f7;color:#d33;text-align:left}
+.logoutIcon{width:39px;height:39px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#ffecec}
+.logoutButton div{flex:1}
+.logoutButton strong{display:block;font-size:14px}
+.logoutButton small{display:block;margin-top:3px;color:#999;font-size:11px}
+.logoutArrow{font-size:23px;color:#bbb}
+
+/* FOUNDER */
+.founderCard{display:flex;align-items:center;gap:12px;margin:0 18px 20px;padding:15px 16px;background:#fff;border:1px solid #eeeef4;border-radius:19px;box-shadow:0 7px 20px #20203a07}
+.founderCard>div:nth-child(2){flex:1}
+.founderCard small,.founderCard strong{display:block}
+.founderCard small{color:#999;font-size:10px;text-transform:uppercase;letter-spacing:.6px}
+.founderCard strong{margin-top:3px;font-size:14px}
+.founderIcon{width:43px;height:43px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:#f1eaff}
+
+/* THEME / ABOUT */
+.aboutHeader{display:flex;align-items:center;gap:13px;padding:24px 18px 17px}
+.aboutHeader h1{margin:0;font-size:22px}
+.aboutHeader p{margin:4px 0 0;color:#888;font-size:13px}
+.themeOption{width:100%;display:flex;align-items:center;gap:13px;padding:16px;border:0;border-bottom:1px solid #f0f0f4;background:transparent;text-align:left}
+.themeOption:last-child{border-bottom:0}
+.themeEmoji{width:43px;height:43px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:#f5f1ff;font-size:20px}
+.themeOption div{flex:1}
+.themeOption strong,.themeOption small{display:block}
+.themeOption small{margin-top:4px;color:#888;font-size:11px}
+.aboutHero{padding:26px 20px;text-align:center}
+.aboutLogo{font-size:52px}
+.aboutHero h2{margin:10px 0 5px}
+.aboutHero p{margin:0 0 12px;color:#888;font-size:13px}
+.versionBadge{display:inline-block;padding:6px 12px;border-radius:20px;background:#f0eaff;color:#7c3aed;font-size:11px;font-weight:800}
+.aboutCard{padding:20px}
+.aboutCard h2{margin:0 0 12px;font-size:18px}
+.aboutCard h3{margin-top:20px;font-size:15px}
+.aboutCard p{color:#777;line-height:1.6;font-size:13px}
+.featureItem{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid #f0f0f4}
+.featureItem:last-child{border-bottom:0}
+.featureItem>span{font-size:21px}
+.featureItem strong{font-size:14px}
+.featureItem p{margin:4px 0 0}
+.aboutQuote{margin:0 18px 18px;padding:22px;text-align:center;border-radius:20px;background:linear-gradient(135deg,#f0eaff,#faf7ff);color:#6d28d9;font-weight:600;font-size:14px}
+.madeWithLove{text-align:center;color:#999;font-size:11px}
+
+/* PHOTO */
+.photoPreviewBox{margin-bottom:12px;padding:10px;border-radius:16px;background:#f7f7fb;text-align:center}
+.preview{width:100%;max-height:200px;object-fit:contain;border-radius:12px}
+.photoPreviewBox button{margin-top:8px;border:0;background:transparent;color:#d33;font-weight:600}
+
+/* BOTTOM NAV */
+.bottomNav{position:fixed;z-index:100;left:12px;right:12px;bottom:12px;height:70px;display:grid;grid-template-columns:repeat(4,1fr);padding:6px;border:1px solid #eeeef4;border-radius:23px;background:#fffffff2;backdrop-filter:blur(18px);box-shadow:0 14px 38px #20203a1c}
+.bottomNav button{border:0;border-radius:17px;background:transparent;color:#92929c}
+.bottomNav button span,.bottomNav button small{display:block}
+.bottomNav button span{font-size:19px}
+.bottomNav button small{margin-top:3px;font-size:10px;font-weight:700}
+.bottomNav button.active{background:#f0eaff;color:#6d28d9}
+
+/* LOGIN */
+.loginPage{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,#f5f0ff,#faf9ff)}
+.loginCard{width:100%;max-width:390px;padding:36px 25px;text-align:center;background:#fff;border:1px solid #eeeef4;border-radius:28px;box-shadow:0 20px 55px #3c1e641f}
+.loginCard .brandIcon{margin:0 auto 18px}
+.loginCard h1{margin:0 0 8px}
+.loginCard p{color:#777;line-height:1.5;font-size:14px}
+.googleLoginButton{width:100%;height:54px;margin-top:18px;border:0;border-radius:15px;background:#202124;color:#fff;font-weight:700}
+
+/* DARK MODE */
+body.darkMode{background:#111116;color:#f4f4f5}
+body.darkMode .searchBox,body.darkMode .addForm,body.darkMode .actionCard,body.darkMode .itemCard,body.darkMode .emptyState,body.darkMode .settingsCard,body.darkMode .syncCard,body.darkMode .accountCard,body.darkMode .aboutCard,body.darkMode .aboutHero,body.darkMode .themeCard,body.darkMode .founderCard,body.darkMode .bellButton,body.darkMode .backButton,body.darkMode .loginCard{background:#1b1b22;border-color:#292933}
+body.darkMode .addForm input{background:#15151b;border-color:#30303a;color:#fff}
+body.darkMode .settingRow,body.darkMode .themeOption,body.darkMode .featureItem{border-color:#292933}
+body.darkMode .settingRow small,body.darkMode .brandText p,body.darkMode .itemDetails p,body.darkMode .actionCard small,body.darkMode .accountInfo small,body.darkMode .accountInfo span,body.darkMode .aboutCard p,body.darkMode .pageHeader p,body.darkMode .aboutHeader p,.darkMode .syncText p{color:#aaa}
+body.darkMode .bottomNav{background:#1b1b22f2;border-color:#292933}
+body.darkMode .bottomNav button.active{background:#30224b;color:#c4a7ff}
+body.darkMode .itemButtons button,body.darkMode .cancelButton{background:#292932;color:#fff}
+body.darkMode .loginPage{background:#111116}
+body.darkMode .syncDivider{background:#292933}
+body.darkMode .logoutButton{background:#26191b;border-color:#4b272a}
+
+/* RESPONSIVE */
+@media(min-width:600px){
+.app{max-width:600px;margin:auto}
+.bottomNav{max-width:576px;left:50%;right:auto;width:calc(100% - 24px);transform:translateX(-50%)}
+}
+@media(max-width:360px){
+.welcomeCard{padding:18px}
+.welcomeEmoji{font-size:45px}
+.itemButtons button{width:34px;height:34px}
+.bottomNav button small{font-size:9px}
+.syncActive{display:none}
+}
+
+/* ===== NEW LOGIN PAGE DESIGN ===== */
+
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(190, 150, 255, 0.18), transparent 35%),
+    radial-gradient(circle at 80% 80%, rgba(160, 110, 255, 0.15), transparent 35%),
+    linear-gradient(135deg, #faf7ff 0%, #f1eaff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.loginPage::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(145, 70, 240, 0.08);
+  top: -180px;
+  right: -150px;
+}
+
+.loginPage::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: rgba(170, 120, 255, 0.07);
+  bottom: -160px;
+  left: -130px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 430px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 32px;
+  padding: 42px 28px 34px;
+  text-align: center;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  box-shadow:
+    0 25px 70px rgba(95, 45, 180, 0.16),
+    0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.loginCard .brandIcon {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 24px;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  background: linear-gradient(135deg, #7b2cff, #a855f7);
+  box-shadow: 0 15px 35px rgba(126, 45, 220, 0.3);
+}
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 800;
+  color: #15151d;
+  letter-spacing: -1px;
+}
+
+.loginCard h1::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 5px;
+  border-radius: 10px;
+  margin: 16px auto 20px;
+  background: linear-gradient(90deg, #8b35e8, #a855f7);
+}
+
+.loginCard > p {
+  margin: 0 auto 30px;
+  max-width: 340px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #77727e;
+}
+
+/* Feature highlights */
+.loginCard::before {
+  content: "";
+  display: block;
+  white-space: pre-wrap;
+  margin: 0 auto 28px;
+  padding: 18px 12px;
+  border-radius: 20px;
+  background: #faf7ff;
+  color: #5f3c8f;
+  font-size: 13px;
+  line-height: 2.2;
+  font-weight: 600;
+}
+
+/* Google Login Button */
+.googleLoginButton {
+  width: 100%;
+  min-height: 64px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #7430d9, #8b35e8);
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(116, 48, 217, 0.28);
+  transition: all 0.2s ease;
+}
+
+.googleLoginButton:active {
+  transform: scale(0.97);
+}
+
+.googleLoginButton:hover {
+  box-shadow: 0 16px 35px rgba(116, 48, 217, 0.38);
+}
+
+/* Small security message */
+.googleLoginButton::after {
+  content: "";
+  display: block;
+  margin-top: 22px;
+  color: #85808c;
+  font-size: 13px;
+  font-weight: 500;
+  background: transparent;
+}
+
+/* Dark mode */
+body.darkMode .loginPage {
+  background: linear-gradient(135deg, #17121f, #241735);
+}
+
+body.darkMode .loginCard {
+  background: #211b2b;
+}
+
+body.darkMode .loginCard h1 {
+  color: #ffffff;
+}
+
+body.darkMode .loginCard > p {
+  color: #c4bccf;
+}
+
+body.darkMode .loginCard::before {
+  background: #2c213a;
+  color: #d5baff;
+}
+
+/* Small screens */
+@media (max-width: 380px) {
+  .loginCard {
+    padding: 32px 20px 28px;
+    border-radius: 26px;
+  }
+
+  .loginCard h1 {
+    font-size: 32px;
+  }
+
+  .loginCard .brandIcon {
+    width: 78px;
+    height: 78px;
+    font-size: 44px;
+  }
+
+  .googleLoginButton {
+    font-size: 17px;
+  }
+}
+
+
+
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f6f7fb;
+  box-sizing: border-box;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 48px 28px 36px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(30, 35, 60, 0.10);
+  border: 1px solid rgba(20, 20, 40, 0.05);
+}
+
+/* Premium App Logo */
+.loginCard .brandIcon {
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 26px;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #5b5ce2, #3f41b8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  position: relative;
+  box-shadow: 0 14px 30px rgba(70, 70, 190, 0.25);
+}
+
+/* Box */
+.loginCard .brandIcon::before {
+  content: "▣";
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Check mark */
+.loginCard .brandIcon::after {
+  content: "✓";
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4d50c8;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.loginCard h1 {
+  margin: 0;
+  color: #171827;
+  font-size: 38px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+}
+
+.loginCard p {
+  margin: 16px auto 30px;
+  color: #77798a;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+/* Google Login Button */
+.googleLoginButton {
+  width: 100%;
+  min-height: 58px;
+  border: none;
+  border-radius: 16px;
+  background: #17181d;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 20px rgba(20, 20, 25, 0.16);
+}
+
+.googleLoginButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(20, 20, 25, 0.22);
+}
+
+.googleLoginButton:active {
+  transform: scale(0.98);
+}
+
+/* Remove old emoji-style logo appearance */
+.loginCard .brandIcon {
+  font-family: Arial, sans-serif;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 40px 22px 30px;
+    border-radius: 24px;
+  }
+
+  .loginCard h1 {
+    font-size: 34px;
+  }
+
+  .loginCard .brandIcon {
+    width: 78px;
+    height: 78px;
+    border-radius: 22px;
+  }
+}
+
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(124, 58, 237, 0.12), transparent 35%),
+    radial-gradient(circle at 90% 90%, rgba(99, 102, 241, 0.10), transparent 35%),
+    #f7f7fb;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 430px;
+  padding: 48px 32px 36px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(120, 80, 180, 0.08);
+  border-radius: 32px;
+  text-align: center;
+  box-sizing: border-box;
+  box-shadow:
+    0 24px 60px rgba(30, 20, 60, 0.10),
+    0 4px 16px rgba(30, 20, 60, 0.05);
+}
+
+.loginLogo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.logoBox {
+  width: 82px;
+  height: 82px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #6d5dfc, #5145cd);
+  box-shadow: 0 14px 30px rgba(81, 69, 205, 0.25);
+  position: relative;
+}
+
+.logoBox::before {
+  content: "";
+  width: 38px;
+  height: 38px;
+  border: 4px solid white;
+  border-radius: 10px;
+  position: absolute;
+}
+
+.logoBox::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 15px;
+  right: 14px;
+  box-shadow: 0 0 0 4px #5145cd;
+}
+
+.logoPin {
+  color: #5145cd;
+  background: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  position: relative;
+  z-index: 2;
+}
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  color: #15151c;
+}
+
+.loginAccent {
+  width: 54px;
+  height: 5px;
+  margin: 18px auto 24px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6d5dfc, #8b5cf6);
+}
+
+.loginCard h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #24232d;
+}
+
+.loginSubtitle {
+  margin: 0 auto 30px;
+  max-width: 330px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #777783;
+}
+
+.googleLoginButton {
+  width: 100%;
+  min-height: 58px;
+  border: none;
+  border-radius: 17px;
+  background: #17181d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(20, 20, 25, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.googleLoginButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(20, 20, 25, 0.20);
+}
+
+.googleLoginButton:active {
+  transform: scale(0.98);
+}
+
+.googleIcon {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: white;
+  color: #4285f4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.loginFooter {
+  margin: 22px 0 0;
+  font-size: 13px;
+  color: #9a9aa5;
+}
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 40px 24px 30px;
+    border-radius: 28px;
+  }
+
+  .loginCard h1 {
+    font-size: 34px;
+  }
+
+  .loginCard h2 {
+    font-size: 19px;
+  }
+}
+
+
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(124, 58, 237, 0.12), transparent 35%),
+    radial-gradient(circle at 90% 90%, rgba(99, 102, 241, 0.10), transparent 35%),
+    #f7f7fb;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 430px;
+  padding: 48px 32px 36px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(120, 80, 180, 0.08);
+  border-radius: 32px;
+  text-align: center;
+  box-sizing: border-box;
+  box-shadow:
+    0 24px 60px rgba(30, 20, 60, 0.10),
+    0 4px 16px rgba(30, 20, 60, 0.05);
+}
+
+.loginLogo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.logoBox {
+  width: 82px;
+  height: 82px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #6d5dfc, #5145cd);
+  box-shadow: 0 14px 30px rgba(81, 69, 205, 0.25);
+  position: relative;
+}
+
+.logoBox::before {
+  content: "";
+  width: 38px;
+  height: 38px;
+  border: 4px solid white;
+  border-radius: 10px;
+  position: absolute;
+}
+
+.logoBox::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 15px;
+  right: 14px;
+  box-shadow: 0 0 0 4px #5145cd;
+}
+
+.logoPin {
+  color: #5145cd;
+  background: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  position: relative;
+  z-index: 2;
+}
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  color: #15151c;
+}
+
+.loginAccent {
+  width: 54px;
+  height: 5px;
+  margin: 18px auto 24px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6d5dfc, #8b5cf6);
+}
+
+.loginCard h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #24232d;
+}
+
+.loginSubtitle {
+  margin: 0 auto 30px;
+  max-width: 330px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #777783;
+}
+
+.googleLoginButton {
+  width: 100%;
+  min-height: 60px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 18px;
+  background: #17181d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(20, 20, 25, 0.16);
+}
+
+.googleIcon {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: white;
+  color: #4285f4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.loginFooter {
+  display: none !important;
+}
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 40px 24px 30px;
+    border-radius: 28px;
+  }
+
+  .loginCard h1 {
+    font-size: 34px;
+  }
+
+  .loginCard h2 {
+    font-size: 19px;
+  }
+}
+
+
+/* ===== NEW PREMIUM LOGIN DESIGN ===== */
+
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f7f7f9;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 420px;
+  padding: 52px 32px 42px;
+  box-sizing: border-box;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 28px;
+  border: 1px solid #eeeeF2;
+  box-shadow: 0 20px 55px rgba(20, 20, 30, 0.08);
+}
+
+/* Minimal premium logo */
+
+.premiumLogo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.logoShape {
+  width: 76px;
+  height: 76px;
+  border-radius: 24px;
+  background: #17181d;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 28px rgba(20, 20, 25, 0.16);
+}
+
+/* Simple "where is it kept" symbol */
+
+.logoShape::before {
+  content: "";
+  width: 30px;
+  height: 38px;
+  border: 4px solid #ffffff;
+  border-radius: 18px 18px 18px 18px;
+  transform: rotate(45deg);
+  position: absolute;
+}
+
+.logoShape::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.logoDot {
+  width: 5px;
+  height: 5px;
+  background: #17181d;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+/* App Name */
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #17181d;
+}
+
+/* Main tagline */
+
+.loginTagline {
+  margin: 14px 0 8px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #292a31;
+}
+
+/* Description */
+
+.loginDescription {
+  max-width: 330px;
+  margin: 0 auto 32px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #777982;
+}
+
+/* Google Button */
+
+.googleLoginButton {
+  width: 100%;
+  height: 58px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 16px;
+  background: #17181d;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 24px rgba(20, 20, 25, 0.15);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.googleLoginButton:active {
+  transform: scale(0.98);
+}
+
+.googleLoginButton:hover {
+  background: #25262c;
+  box-shadow: 0 14px 30px rgba(20, 20, 25, 0.20);
+}
+
+/* Google G */
+
+.googleIcon {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4285f4;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  font-weight: 800;
+
+  flex-shrink: 0;
+}
+
+/* Remove unwanted old login text */
+
+.loginFooter {
+  display: none !important;
+}
+
+.loginCard::after {
+  display: none !important;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 42px 24px 32px;
+    border-radius: 24px;
+  }
+
+  .premiumLogo {
+    margin-bottom: 24px;
+  }
+
+  .logoShape {
+    width: 70px;
+    height: 70px;
+    border-radius: 22px;
+  }
+
+  .loginCard h1 {
+    font-size: 32px;
+  }
+
+  .loginTagline {
+    font-size: 18px;
+  }
+
+  .loginDescription {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .googleLoginButton {
+    height: 56px;
+    font-size: 16px;
+  }
+}
+
+
+/* ===== KAHAN RAKHA PREMIUM LOGIN ===== */
+
+.loginPage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f6f6f8;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 410px;
+  padding: 48px 30px 36px;
+  box-sizing: border-box;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 28px;
+  border: 1px solid #eeeeF2;
+  box-shadow: 0 20px 60px rgba(20, 20, 30, 0.08);
+}
+
+.premiumLogo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.logoMark {
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  background: #17181d;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 28px rgba(20, 20, 25, 0.16);
+}
+
+.logoCircle {
+  width: 34px;
+  height: 34px;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  position: relative;
+}
+
+.logoCircle::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ffffff;
+  border-radius: 50%;
+  top: 9px;
+  left: 9px;
+}
+
+.logoLine {
+  position: absolute;
+  width: 28px;
+  height: 4px;
+  background: #ffffff;
+  border-radius: 10px;
+  bottom: 17px;
+  right: 13px;
+  transform: rotate(-45deg);
+}
+
+.loginCard h1 {
+  margin: 0;
+  color: #17181d;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.loginTagline {
+  margin: 14px 0 8px;
+  color: #292a31;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.loginDescription {
+  max-width: 330px;
+  margin: 0 auto 30px;
+  color: #777982;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.googleLoginButton {
+  width: 100%;
+  height: 58px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 16px;
+  background: #17181d;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(20, 20, 25, 0.15);
+}
+
+.googleIcon {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4285f4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 40px 24px 32px;
+    border-radius: 24px;
+  }
+
+  .loginCard h1 {
+    font-size: 32px;
+  }
+
+  .loginTagline {
+    font-size: 18px;
+  }
+
+  .loginDescription {
+    font-size: 14px;
+  }
+
+  .googleLoginButton {
+    height: 56px;
+    font-size: 16px;
+  }
+}
+
+
+/* ===== PREMIUM LOGIN PAGE REDESIGN ===== */
+
+.loginPage {
+  min-height: 100vh !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 24px !important;
+  box-sizing: border-box !important;
+  background: #f6f6f8 !important;
+}
+
+.loginCard {
+  width: 100% !important;
+  max-width: 410px !important;
+  padding: 48px 30px 38px !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+  background: #ffffff !important;
+  border-radius: 28px !important;
+  border: 1px solid #eeeeF2 !important;
+  box-shadow: 0 20px 60px rgba(20, 20, 30, 0.08) !important;
+}
+
+/* Hide old logo and create a simple premium icon */
+
+.loginCard .brandIcon {
+  width: 72px !important;
+  height: 72px !important;
+  margin: 0 auto 26px !important;
+  border-radius: 22px !important;
+  background: #17181d !important;
+  color: #ffffff !important;
+  font-size: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 12px 28px rgba(20, 20, 25, 0.16) !important;
+  position: relative !important;
+}
+
+/* Minimal "where kept" logo */
+
+.loginCard .brandIcon::before {
+  content: "⌂" !important;
+  font-size: 42px !important;
+  line-height: 1 !important;
+  color: #ffffff !important;
+  font-weight: 300 !important;
+}
+
+.loginCard h1 {
+  margin: 0 !important;
+  color: #17181d !important;
+  font-size: 36px !important;
+  line-height: 1.2 !important;
+  font-weight: 800 !important;
+  letter-spacing: -1px !important;
+}
+
+.loginCard p {
+  margin: 16px auto 30px !important;
+  max-width: 330px !important;
+  color: #777982 !important;
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+}
+
+/* Google button */
+
+.loginCard .googleLoginButton {
+  width: 100% !important;
+  height: 58px !important;
+  padding: 0 20px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  background: #17181d !important;
+  color: #ffffff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  box-shadow: 0 10px 24px rgba(20, 20, 25, 0.15) !important;
+}
+
+/* Center button text */
+
+.loginCard .googleLoginButton span {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Google G */
+
+.loginCard .googleLoginButton .googleIcon {
+  width: 25px !important;
+  height: 25px !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  color: #4285f4 !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px !important;
+  }
+
+  .loginCard {
+    padding: 40px 24px 32px !important;
+    border-radius: 24px !important;
+  }
+
+  .loginCard h1 {
+    font-size: 32px !important;
+  }
+
+  .loginCard p {
+    font-size: 14px !important;
+  }
+
+  .loginCard .googleLoginButton {
+    height: 56px !important;
+    font-size: 16px !important;
+  }
+}
+
+
+
+/* ===== PREMIUM LOGIN SCREEN ===== */
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(145deg, #f7f5ff 0%, #ffffff 55%, #f1efff 100%);
+  box-sizing: border-box;
+}
+
+.loginCard {
+  width: min(100%, 420px);
+  padding: 48px 34px 42px;
+  background: rgba(255,255,255,0.96);
+  border: 1px solid rgba(99,102,241,0.08);
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 24px 70px rgba(30, 27, 75, 0.12);
+  box-sizing: border-box;
+}
+
+.loginCard .brandIcon {
+  width: 76px !important;
+  height: 76px !important;
+  margin: 0 auto 24px !important;
+  border-radius: 24px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #17181d !important;
+  box-shadow: 0 14px 30px rgba(23,24,29,0.18) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.loginCard .brandIcon::before,
+.loginCard .brandIcon::after {
+  content: none !important;
+  display: none !important;
+}
+
+.brandMark {
+  width: 38px;
+  height: 38px;
+  border: 3px solid #ffffff;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginCard h1 {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 750;
+  letter-spacing: -1.4px;
+  color: #17181d;
+}
+
+.loginSubtitle {
+  margin: 16px auto 32px !important;
+  max-width: 310px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #777985;
+}
+
+.googleLoginButton {
+  width: 100%;
+  min-height: 58px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px;
+  padding: 0 24px !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 17px !important;
+  background: #17181d !important;
+  color: #ffffff !important;
+  font-size: 17px !important;
+  font-weight: 650 !important;
+  white-space: nowrap !important;
+  box-sizing: border-box;
+  box-shadow: 0 12px 28px rgba(23,24,29,0.18) !important;
+}
+
+.googleLoginButton::before,
+.googleLoginButton::after {
+  content: none !important;
+  display: none !important;
+}
+
+.googleLoginButton:hover {
+  transform: translateY(-1px);
+  background: #222329 !important;
+}
+
+.googleIcon {
+  width: 25px;
+  height: 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4285f4;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 40px 24px 34px;
+    border-radius: 26px;
+  }
+
+  .loginCard h1 {
+    font-size: 34px;
+  }
+
+  .googleLoginButton {
+    font-size: 16px !important;
+  }
+}
+
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f7f8fc;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 390px;
+  padding: 42px 30px 34px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e9eaf0;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.10);
+}
+
+.loginCard .brandIcon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #111827, #374151);
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.20);
+  font-size: 0;
+}
+
+.loginCard .brandIcon::before {
+  content: "⌂";
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.loginCard h1 {
+  margin: 0 0 10px;
+  color: #111827;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.loginCard .loginSubtitle {
+  margin: 0 auto 28px;
+  max-width: 280px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.googleLoginButton {
+  width: 100%;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 14px;
+  background: #111827;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.googleLoginButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.20);
+}
+
+.googleLoginButton:active {
+  transform: translateY(0);
+}
+
+.googleIcon {
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4285f4;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .loginPage {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 36px 22px 28px;
+    border-radius: 22px;
+  }
+}
+
+
+/* ===== PREMIUM LOGO + GOOGLE BUTTON ===== */
+
+.loginCard .brandIcon {
+  background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 50%, #9333ea 100%) !important;
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.28) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.loginCard .brandIcon::before {
+  content: "⌂" !important;
+  color: #ffffff !important;
+  font-size: 34px !important;
+  font-weight: 600 !important;
+}
+
+.googleLoginButton {
+  background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 50%, #8b5cf6 100%) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  box-shadow: 0 12px 28px rgba(109, 40, 217, 0.28) !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.googleLoginButton:hover {
+  background: linear-gradient(135deg, #4c1d95 0%, #6d28d9 50%, #7c3aed 100%) !important;
+  box-shadow: 0 16px 34px rgba(109, 40, 217, 0.34) !important;
+}
+
+.googleLoginButton .googleIcon {
+  background: #ffffff !important;
+  color: #4285f4 !important;
+}
+
+
+
+/* Premium Login Logo */
+.loginCard .brandIcon {
+  position: relative !important;
+  width: 88px !important;
+  height: 88px !important;
+  border-radius: 26px !important;
+  margin: 0 auto 24px !important;
+  background: linear-gradient(135deg, #6d28d9, #8b5cf6) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 18px 40px rgba(109, 40, 217, 0.25) !important;
+  color: white !important;
+  font-size: 0 !important;
+}
+
+.loginCard .brandLogo {
+  width: 38px;
+  height: 48px;
+  border: 4px solid white;
+  border-radius: 22px 22px 22px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  position: relative;
+}
+
+.loginCard .brandLogo::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: white;
+  border-radius: 50%;
+}
+
+.loginCard .brandCheck {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: white;
+  color: #6d28d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 800;
+  box-shadow: 0 5px 14px rgba(0,0,0,.18);
+}
+
+/* Premium Google Login Button */
+.loginCard .googleLoginButton {
+  width: 100% !important;
+  height: 58px !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  background: linear-gradient(135deg, #6d28d9, #8b5cf6) !important;
+  color: white !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  box-shadow: 0 12px 28px rgba(109, 40, 217, .28) !important;
+}
+
+.loginCard .googleLoginButton:active {
+  transform: scale(.98);
+}
+
+.loginCard .googleIcon {
+  font-size: 20px !important;
+  font-weight: 800 !important;
+  color: white !important;
+}

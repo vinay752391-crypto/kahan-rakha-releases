@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "338295450527",
+    "project_id": "kahan-rakha",
+    "storage_bucket": "kahan-rakha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338295450527:android:fd76e3d2bec0ae1a72ebaa",
+        "android_client_info": {
+          "package_name": "com.kahanrakha.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338295450527-q1vh73gh06ole0mf0h1ir3o14mlbcpon.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdCkO6r_KAdOOcKW358SXbjSQRVvnU4dM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338295450527-q1vh73gh06ole0mf0h1ir3o14mlbcpon.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

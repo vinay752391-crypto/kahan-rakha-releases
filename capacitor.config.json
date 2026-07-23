@@ -1,0 +1,10 @@
+{
+  "appId": "com.kahanrakha.app",
+  "appName": "Kahan Rakha?",
+  "webDir": "dist",
+  "plugins": {
+    "FirebaseAuthentication": {
+      "providers": ["google.com"]
+    }
+  }
+}
